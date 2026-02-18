@@ -1,0 +1,8 @@
+
+{
+  "name": "Dr. Zaid Ali Shah - Orthodontics & Dental Care",
+  "description": "High-trust, professional dental clinic website for Dr. Zaid Ali Shah in Karachi, specializing in orthodontics and general dental care.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
