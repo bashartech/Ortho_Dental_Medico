@@ -58,7 +58,7 @@ const Home: React.FC = () => {
           <div className="lg:w-1/2 mt-16 lg:mt-0 relative px-4 sm:px-0">
             <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
               <img
-                src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=2070"
+                src="/image.png"
                 alt="Modern Dental Clinic"
                 className="w-full h-auto object-cover aspect-[4/3]"
               />
@@ -126,9 +126,9 @@ const Home: React.FC = () => {
             </div>
             <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=2070"
+                src="img2.jpg"
                 alt="Dental equipment"
-                className="rounded-3xl shadow-2xl"
+                className="rounded-3xl w-[500px] shadow-2xl"
               />
               <div className="absolute -top-10 -right-10 w-32 h-32 bg-primary-600 rounded-full flex items-center justify-center text-white text-center p-4 border-8 border-white hidden md:flex">
                 <span className="font-bold text-sm">10+ Years Experience</span>
@@ -145,7 +145,7 @@ const Home: React.FC = () => {
             <div className="absolute top-0 right-0 w-64 h-64 bg-primary-600/10 rounded-full -mr-32 -mt-32"></div>
             <div className="lg:w-1/3 shrink-0">
               <img
-                src={DENTISTS[0].image}
+                src={"/img3.jpg"}
                 alt={DENTISTS[0].name}
                 className="w-full h-[450px] object-cover rounded-3xl border-4 border-primary-500/20"
               />

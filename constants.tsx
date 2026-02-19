@@ -20,7 +20,8 @@ export const SERVICES: Service[] = [
     title: 'General Dentistry',
     description: 'Comprehensive oral health exams, cleanings, and preventive treatments for all ages.',
     icon: 'Stethoscope',
-    longDescription: 'Our general dentistry services focus on maintaining your oral health and preventing issues before they start. We provide thorough cleanings, cavity detection, and gum health assessments.'
+    longDescription: 'Our general dentistry services focus on maintaining your oral health and preventing issues before they start. We provide thorough cleanings, cavity detection, and gum health assessments.',
+    
   },
   {
     id: 'ortho',
@@ -28,13 +29,6 @@ export const SERVICES: Service[] = [
     description: 'Expert braces and alignment solutions for a perfectly straight, confident smile.',
     icon: 'AlignJustify',
     longDescription: 'Dr. Zaid Ali Shah specializes in modern orthodontic treatments, including traditional braces and clear aligners, tailored for both children and adults in Karachi.'
-  },
-  {
-    id: 'cosmetic',
-    title: 'Cosmetic Dentistry',
-    description: 'Transform your smile with veneers, bonding, and aesthetic enhancements.',
-    icon: 'Sparkles',
-    longDescription: 'Enhance your natural beauty with our aesthetic procedures designed to correct chips, gaps, and discoloration for a radiant smile.'
   },
   {
     id: 'whitening',
@@ -119,10 +113,10 @@ export const REVIEWS: Review[] = [
 export const CLINIC_INFO = {
   name: 'Orthodontics & Dental Care',
   doctor: 'Dr. Zaid Ali Shah',
-  address: 'Suite 204, Professional Center, Karachi, Pakistan',
-  phone: '+92 300 1234567',
-  email: 'info@drzaidalishah.com',
-  whatsapp: '923001234567',
+  address: 'kachi memon society bahadrabad , Karachi, Pakistan',
+  phone: '0345 1961979',
+  email: 'dr.zaid111@gmail.com',
+  whatsapp: '92345 1961979',
   facebook: 'https://facebook.com/drzaidalishah',
-  workingHours: 'Mon - Sat: 11:00 AM - 9:00 PM'
+  workingHours: 'Always Open'
 };

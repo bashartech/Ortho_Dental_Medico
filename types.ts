@@ -5,6 +5,7 @@ export interface Service {
   description: string;
   icon: string;
   longDescription?: string;
+  // image:string
 }
 
 export interface Dentist {

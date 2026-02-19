@@ -21,9 +21,9 @@ const About: React.FC = () => {
             <div className="lg:w-1/2">
               <div className="relative">
                 <img 
-                  src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=2070" 
+                  src="/img4.jpg" 
                   alt="Modern clinic interior" 
-                  className="rounded-3xl shadow-xl"
+                  className="rounded-3xl w-[400px] shadow-xl"
                 />
                 <div className="absolute -bottom-6 -right-6 bg-primary-600 text-white p-8 rounded-2xl hidden md:block">
                   <p className="text-4xl font-bold mb-1">10+</p>

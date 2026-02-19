@@ -22,7 +22,7 @@ const Dentists: React.FC = () => {
               <div className="flex flex-col lg:flex-row">
                 <div className="lg:w-2/5 relative">
                   <img 
-                    src={dentist.image} 
+                    src={"/img6.jpg"} 
                     alt={dentist.name} 
                     className="w-full h-full object-cover min-h-[500px]"
                   />

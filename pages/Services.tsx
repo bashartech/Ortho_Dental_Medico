@@ -23,16 +23,16 @@ const Services: React.FC = () => {
               const Icon = (LucideIcons as any)[service.icon];
               const isEven = index % 2 === 0;
               return (
-                <div key={service.id} className={`flex flex-col ${isEven ? 'lg:flex-row' : 'lg:flex-row-reverse'} items-center gap-16`}>
+                <div key={service.id} className={`flex flex-col   gap-16`}>
                   <div className="lg:w-1/2">
-                    <div className="relative rounded-[2rem] overflow-hidden group">
+                    {/* <div className="relative rounded-[2rem] overflow-hidden group">
                       <img 
                         src={`https://picsum.photos/seed/${service.id}/800/600`} 
                         alt={service.title} 
                         className="w-full h-auto shadow-xl group-hover:scale-105 transition-transform duration-700"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-medical-navy/40 to-transparent"></div>
-                    </div>
+                    </div> */}
                   </div>
                   <div className="lg:w-1/2 space-y-6">
                     <div className="w-16 h-16 bg-primary-100 rounded-2xl flex items-center justify-center">
